@@ -1,6 +1,6 @@
 Welcome to the EDV wiki!
 
 * [Requisiti](Requirements)
-* [link utili e documentazione]()
-* [convenzioni specifiche del progetto]()
+* [link utili e documentazione](documentazione)
+* [convenzioni specifiche del progetto](convenzioni)
 
