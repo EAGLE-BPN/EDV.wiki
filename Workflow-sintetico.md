@@ -1,0 +1,1 @@
+* 24/11/2015 - Set up iniziale del progetto EDV in EpiDoc
