@@ -6,6 +6,16 @@ per ora alfabeto e lingua sono segnalati nella lista delle lingue e distinti con
 `                <language ident="la" rend="alphabet">Latino</language>
                 <language ident="it-abru" rend="used">Area mediana - abruzzese</language>`
 
+## Vocabolari controllati
+* sono presenti vocabolari controllati per
+** lingua
+** materiale
+** funzioni
+** stato di conservazione
+* gli ultimi tre possono essere allineati a vocabolari di EAGLE
+* ulteriori link a vocabolari controllati possono essere aggiunti per la tecnica di esecuzione e il tipo di supporto
+
+
 ## Nomi di persone
 
 ## Nomi di luogo
