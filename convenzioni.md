@@ -8,10 +8,10 @@ per ora alfabeto e lingua sono segnalati nella lista delle lingue e distinti con
 
 ## Vocabolari controllati
 * sono presenti vocabolari controllati per
-** lingua
-** materiale
-** funzioni
-** stato di conservazione
+ * lingua
+ * materiale
+ * funzioni
+ * stato di conservazione
 * gli ultimi tre possono essere allineati a vocabolari di EAGLE
 * ulteriori link a vocabolari controllati possono essere aggiunti per la tecnica di esecuzione e il tipo di supporto
 
