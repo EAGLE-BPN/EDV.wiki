@@ -15,6 +15,11 @@ per ora alfabeto e lingua sono segnalati nella lista delle lingue e distinti con
 * gli ultimi tre possono essere allineati a vocabolari di EAGLE
 * ulteriori link a vocabolari controllati possono essere aggiunti per la tecnica di esecuzione e il tipo di supporto
 
+## Bibliografia
+La bibliografia nei file di esempio è fornita abbreviata e prevede dunque una bibliografia master unica. Questa può essere convertita in modo automatico a TEI o Zotero e aggiornata online
+
+## Immagini
+Al momento non sono disponibili immagini da caricare online e linkare o da archiviare e collegare
 
 ## Nomi di persone
 
