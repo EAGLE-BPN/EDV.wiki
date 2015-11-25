@@ -31,21 +31,19 @@ attualmente il commento prevede una serie di div con un subtype:
  * morfologia
  * lessico
 * Commento
- `
- <div type="commentary">
-                <div type="textpart" subtype="linguistica"><head>ANALISI LINGUISTICA</head>
-<div type="textpart" subtype="grafia">
-        <head>Grafia e fonologia:</head></div>                        
-                     <div type="textpart" subtype="morfosintassi">   <head>Morfologia e sintassi</head> 
-</div>    
-                        <div type="textpart" subtype="lessico"><head>Lessico</head>
-                      </div>
-                        </div>
+`<div type="commentary">`
+                `<div type="textpart" subtype="linguistica"><head>ANALISI LINGUISTICA</head>`
+`<div type="textpart" subtype="grafia">`
+        `<head>Grafia e fonologia:</head></div>                        `
+                     `<div type="textpart" subtype="morfosintassi">   <head>Morfologia e sintassi</head> `
+`</div>    `
+                        `<div type="textpart" subtype="lessico"><head>Lessico</head>`
+                      `</div>`
+                        `</div>`
                         
-                        <div type="textpart" subtype="commentary"><head>COMMENTO</head>
-</div>
-</div>
-`
+                        `<div type="textpart" subtype="commentary"><head>COMMENTO</head>`
+`</div>`
+`</div>`
 
 ## Nomi di persone
 
