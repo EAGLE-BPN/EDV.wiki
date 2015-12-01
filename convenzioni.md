@@ -33,7 +33,18 @@ attualmente il commento prevede una serie di div con un subtype:
 * Commento
 
 ## Nomi di persone
+nella descrizione
+* `@type="autore"` per l'autore dell'iscrizione
+* `@type="committente"` per il committente dell'opera
 
 ## Nomi di luogo
 
+* dove il luogo di provenienza originale è identico al luogo di ritrovamento, duplichiamo l'informazione sia in origPlace che in provenance[@type="found"]
+
 ## Lemmi
+
+## Titolo dell'opera
+`title[@type="workofart"]` e.g. : Storie della vita di San Francesco
+
+## Bibliografia
+Zotero
