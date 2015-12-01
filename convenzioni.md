@@ -39,7 +39,16 @@ nella descrizione
 
 ## Nomi di luogo
 
-* dove il luogo di provenienza originale è identico al luogo di ritrovamento, duplichiamo l'informazione sia in origPlace che in `provenance[@type="found"]`
+* dove il luogo di provenienza originale è identico al luogo di ritrovamento, duplichiamo l'informazione sia in `origPlace `che in `provenance[@type="found"]`
+* in `provenance[@type="found"]` il luogo esatto di conservazione o ritrovamento viene marcato con un semplice `placeName `senza `@type` o `@ref` per ora.
+* niente `placeName` per la provincia
+
+
+## Note sulla costituzione del testo
+Note relative alla costituzione del testo, per esempio se è stato trascritto solo dalle foto e come, vengono messe in `creation`
+
+## riferimenti interni al file 
+
 
 ## Lemmi
 
