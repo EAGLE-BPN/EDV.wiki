@@ -20,6 +20,7 @@ La bibliografia nei file di esempio è fornita abbreviata e prevede dunque una b
 
 ## Immagini
 Al momento non sono disponibili immagini da caricare online e linkare o da archiviare e collegare
+Immagini note vengono segnalate con un commento per futuri sviluppi
 
 ## Apparato Critico
 è possibile compilare un apparato critico composito da annotazioni interne al testo e note
@@ -48,12 +49,13 @@ nella descrizione
 Note relative alla costituzione del testo, per esempio se è stato trascritto solo dalle foto e come, vengono messe in `creation`
 
 ## riferimenti interni al file 
-
+`ref`
 
 ## Lemmi
 
 ## Titolo dell'opera
-`title[@type="workofart"]` e.g. : Storie della vita di San Francesco
+*`title[@type="workofart"]` e.g. : Storie della vita di San Francesco
+*titoli di parti dell'opera, come dei pannelli nella basilica di San Francesco vengono inseriti come `head` nei div[@subtype='xxxx']
 
 ## Bibliografia
 * Zotero Master biblio da fare
