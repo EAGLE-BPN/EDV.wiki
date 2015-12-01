@@ -60,3 +60,6 @@ Note relative alla costituzione del testo, per esempio se è stato trascritto so
 ## Bibliografia
 * Zotero Master biblio da fare
 * alcuni identificatori sono già stati inseriti 
+
+## Punti separativi
+`g[@type='punto']`
