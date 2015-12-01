@@ -39,7 +39,7 @@ nella descrizione
 
 ## Nomi di luogo
 
-* dove il luogo di provenienza originale è identico al luogo di ritrovamento, duplichiamo l'informazione sia in origPlace che in provenance[@type="found"]
+* dove il luogo di provenienza originale è identico al luogo di ritrovamento, duplichiamo l'informazione sia in origPlace che in `provenance[@type="found"]`
 
 ## Lemmi
 
