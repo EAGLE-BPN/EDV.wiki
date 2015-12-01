@@ -56,4 +56,5 @@ Note relative alla costituzione del testo, per esempio se è stato trascritto so
 `title[@type="workofart"]` e.g. : Storie della vita di San Francesco
 
 ## Bibliografia
-Zotero
+* Zotero Master biblio da fare
+* alcuni identificatori sono già stati inseriti 
